@@ -115,20 +115,13 @@ h3 {
     z-index: 50;
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: flex-end;
     gap: 1rem;
     padding: 0.85rem var(--pad);
     background: rgba(11, 31, 58, 0.94);
     backdrop-filter: blur(8px);
     font-family: var(--display);
     color: #fff;
-}
-
-.brand {
-    font-weight: 700;
-    font-size: 1.1rem;
-    text-decoration: none;
-    white-space: nowrap;
 }
 
 .topbar ul {
@@ -784,21 +777,22 @@ h3 {
 
 @media (max-width: 760px) {
     .topbar {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 0.4rem;
-        padding-top: 0.7rem;
-        padding-bottom: 0.5rem;
+        padding-top: 0.6rem;
+        padding-bottom: 0.6rem;
     }
 
+    /* all six links share the width: no sideways scrolling */
     .topbar ul {
         width: 100%;
-        gap: 0.95rem;
-        font-size: 0.95rem;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 0.1rem 0.4rem;
+        overflow: visible;
+        font-size: clamp(0.74rem, 3.6vw, 0.95rem);
     }
 
     html {
-        scroll-padding-top: 96px;
+        scroll-padding-top: 56px;
     }
 
     .hero {
@@ -831,6 +825,12 @@ h3 {
 
     .portrait {
         max-width: 220px;
+        margin: 0 auto;
+    }
+
+    .signature {
+        margin-left: auto;
+        margin-right: auto;
     }
 
     .timeline::before {
@@ -857,7 +857,12 @@ h3 {
 
     .job-head {
         flex-direction: column-reverse;
+        align-items: center;
         gap: 0.75rem;
+    }
+
+    .job-head > div {
+        align-self: stretch;
     }
 
     .project {
