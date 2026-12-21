@@ -363,11 +363,16 @@ h3 {
     line-height: 1.45;
 }
 
+.about-text {
+    max-width: var(--measure);
+}
+
+/* signature: small, signed off at the right end of the text */
 .signature {
-    width: 140px;
+    width: 96px;
     height: auto;
     mix-blend-mode: multiply;
-    margin-top: 1.25rem;
+    margin: 1rem 0 0 auto;
 }
 
 /* work: cold blue */
@@ -829,8 +834,7 @@ h3 {
     }
 
     .signature {
-        margin-left: auto;
-        margin-right: auto;
+        width: 84px;
     }
 
     .timeline::before {
