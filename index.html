@@ -2,608 +2,461 @@
 <html lang="en">
 
 <head>
-
     <!-- Global site tag (gtag.js) - Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-173604070-1"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
-
         gtag('config', 'UA-173604070-1');
     </script>
 
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Amneh Jaber">
     <meta name="description"
-        content="Amneh Jaber's portfolio, a Mechanical Engineer with a strong background in thermodynamics, heat transfer and fluid mechanics.">
-
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Amneh Jaber, M.Sc.</title>
-    <link href="styles.css" rel="stylesheet">
-    <script src="https://platform.linkedin.com/badges/js/profile.js" async defer type="text/javascript"></script>
-
-    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+        content="Amneh Jaber, mechanical engineer (M.Sc.) in thermal-fluid systems: HVAC/R, heat transfer, CFD and energy systems.">
+    <title>Amneh Jaber, M.Sc. | Thermal-fluid systems engineer</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Ubuntu+Sans+Mono:wght@500&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400..700&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap"
+        rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
 
-    <link href="https://fonts.googleapis.com/css2?family=Reenie+Beanie&display=swap" rel="stylesheet">
-
+    <link rel="icon" href="favicon_package_v0.16/favicon.ico" sizes="48x48">
     <link rel="apple-touch-icon" sizes="180x180" href="favicon_package_v0.16/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="favicon_package_v0.16/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="favicon_package_v0.16/favicon-16x16.png">
     <link rel="manifest" href="favicon_package_v0.16/site.webmanifest">
-    <link rel="mask-icon" href="favicon_package_v0.16/safari-pinned-tab.svg" color="#5bbad5">
-    <meta name="msapplication-TileColor" content="AMNEH JABER">
-    <meta name="theme-color" content="#ffffff">
-
+    <link rel="mask-icon" href="favicon_package_v0.16/safari-pinned-tab.svg" color="#0b1f3a">
+    <meta name="msapplication-TileColor" content="#0b1f3a">
+    <meta name="msapplication-config" content="favicon_package_v0.16/browserconfig.xml">
+    <meta name="theme-color" content="#0b1f3a">
 </head>
 
 <body>
+    <a class="skip" href="#about">Skip to content</a>
 
-    <div class="main">
-        <div class="title">
-            <h1><span style="font-family: 'Reenie Beanie', cursive; font-size: 2em;">AMNEH JABER</span></h1>
-            <p style="font-weight: 400;">Mechanical Engineer, M.Sc. | Thermal Fluid Systems</p>
-        </div>
-        <div class="video-container">
-            <video autoplay loop muted>
-                <source src="images/background-video.mp4" type="video/mp4">
-            </video>
-        </div>
-    </div>
-
-    <div class="AboutMe">
-        <img src="images/profile_photo.png" alt="My Photo" width="60%" height="60%">
-
-        <h3>ABOUT ME</h3>
-        <br><br>
-        <p>
-            I am from Jordan and am currently based in Türkiye. I hold a master’s degree in 
-            <strong>Mechanical Engineering</strong>, specializing in <strong>Thermal Fluid Systems</strong>, from 
-            Colorado School of Mines, and a bachelor’s degree in Mechanical Engineering, focusing on 
-            <strong>Thermal Power</strong>, from Jordan University of Science and Technology.
-            <br><br>
-            My interests lie in <strong>thermal</strong>-related fields such as <strong>HVAC/R</strong> 
-            (heating, ventilation, air conditioning and refrigeration systems), <strong>EV battery thermal 
-            management</strong> in the automotive industry, and <strong>Energy systems</strong>.
-            <br>
-            With a solid foundation in engineering principles, hands-on experience, and a passion for innovation, 
-            I bring value to any team and am committed to delivering impactful results.
-            <br><br>
-            Outside of work, I enjoy cooking, improving my Turkish language skills, and taking walks while listening to music.
-            <br>
-            Feel free to explore my professional background, projects, and skills, or connect with me 
-            to discuss how I can contribute to your team.
-        </p>
-        
-        <img src="images/signiture.png" alt="My Signiture" width="120px">
-
-    </div>
-
-
-    <!-- SECTIONS HTML-->
-
-    <div class="section-header">
-        <a class="btn" href="#work-experiance"><img src="icons/experience.png" width="30px"> Experience</a>
-        <a class="btn" href="#education"><img src="icons/education.png" width="30px"> Education</a>
-        <a class="btn" href="#slider"><img src="icons/projects.png" width="30px"> Projects</a>
-        <a class="btn" href="#skills"><img src="icons/skills.png" width="30px"> Skills</a>
-    </div>
-
-    <!--MOBILE SECTION HEADER (HAMBURGER MENU)-->
-
-    <div class="hamburger-menu">
-        <input id="menu__toggle" type="checkbox" />
-        <label class="menu__btn" for="menu__toggle">
-            <span></span>
-        </label>
-
-        <ul class="menu__box">
-            <li><a href="#work-experiance"><img src="icons/experience.png" width="30px"> Experience</a></li>
-            <li><a href="#education"><img src="icons/education.png" width="30px"> Education</a></li>
-            <li><a href="#slider"><img src="icons/projects.png" width="30px"> Projects</a></li>
-            <li><a href="#skills"><img src="icons/skills.png" width="30px"> Skills</a></li>
-            <li><a href="pdf-files/Amneh Jaber (Resume) - 2026.pdf" target="_blank"><img src="icons/resume.png"
-                        width="20px"> Resume</a></li>
-            <li><a href="https://www.linkedin.com/in/amneh-jaber/" target="_blank"><img src="icons/linkedin.png"
-                        width="20px"> linkedin</a></li>
-            <li><a href="mailto:amneh.aj94@gmail.com"><img src="icons/email.png" width="20px"> amneh.aj94@gmail.com</a>
-            </li>
-            <li><a><img src="icons/phone.png" width="20px"> +90 (552) 453 03 41</a></li>
+    <nav class="topbar" aria-label="Main">
+        <a class="brand" href="#top">Amneh Jaber</a>
+        <ul>
+            <li><a class="t-about" href="#about">About</a></li>
+            <li><a class="t-work" href="#work">Work</a></li>
+            <li><a class="t-projects" href="#projects">Projects</a></li>
+            <li><a class="t-education" href="#education">Education</a></li>
+            <li><a class="t-skills" href="#skills">Skills</a></li>
+            <li><a class="t-contact" href="#contact">Contact</a></li>
         </ul>
-    </div>
+    </nav>
 
-    <!--END OF MOBILE MENUE-->
+    <!-- ============ HERO: live flow past a heated cylinder ============ -->
+    <header class="hero" id="top">
+        <canvas id="flow" aria-hidden="true"></canvas>
+        <div class="hero-shade" aria-hidden="true"></div>
 
-    <div id="work-experiance">
-        <h1>[ Work Experience ]</h1>
-
-        <!-- 
-        <div class="column1">
-            <img src="images/???.png" alt="??? logo" width="60%">
-        </div>
-        <div class="column2">
-            <div id="job-summary">
-                <img src="icons/title.png" width="20px"> ???? Research and Development Engineer<br>
-                <img src="icons/company.png" width="20px"> ???? | ???? <br>
-                <img src="icons/location.png" width="20px"> Kocaeli, Türkiye <br>
-                <img src="icons/calender.png" width="20px"> ????. 202? to Present
-            </div>
-            <br><br>
-            <div id="job-description">
-                <ul>
-                    <li>Improving the cooling performance and energy efficiency of domestic refrigerators/freezers, cooling system design, and refrigerated food preservation.</li>
-                    <li>Conducting experimental and aligned numerical studies to investigate the thermal system characteristics and effects on the cooling performance and energy efficiency of refrigeration systems, efficiency of their components and sub-systems.</li>
-                    <li>Analyzing experimental and numerical results to develop the related cooling system and components designs.</li>
-                    <li>Developing alternative cooling system designs, algorithms, and new technology applications to improve thermal performance of the products, in association with the preserved food quality and energy efficiency and having proper cooling under various cooling demands.</li>
-                    <li>Preparing test plans for both systems and components such as compressors and heat exchangers.</li>
-                    <li>Performing theoretical thermal analysis and engineering calculations on the thermodynamics and heat & mass transfer issues related to the cooling system applications.</li>
-                    <li>Reporting, presenting, and sharing outcomes of the R&D project studies across departments and functions.</li>
-                    <br>
-                </ul>
+        <div class="hero-text">
+            <p class="kicker">Mechanical engineer, M.Sc.</p>
+            <h1>Amneh Jaber</h1>
+            <p class="lede">Thermal-fluid systems engineer with over five years of R&amp;D experience in HVAC products and
+                centrifugal pump design.</p>
+            <div class="actions">
+                <a class="btn btn-hot" href="pdf-files/Amneh Jaber (Resume) - 2026.pdf" target="_blank"
+                    rel="noopener">Download résumé (PDF)</a>
+                <a class="btn btn-line" href="mailto:amneh.aj94@gmail.com">Email me</a>
             </div>
         </div>
 
-        <br>
-        <hr style="width: 50%;">
-        <br>
-     -->
-
-        <div class="column1">
-            <img src="images/alarko-carrier-logo.png" alt="Alarko Carrier logo" width="80%">
+        <div class="hero-caption">
+            <button class="flow-toggle" type="button" aria-pressed="false">Pause the flow</button>
         </div>
-        <div class="column2">
-            <div id="job-summary">
-                <img src="icons/title.png" width="20px"> Research and Development Engineer <br>
-                <img src="icons/company.png" width="20px"> Alarko | Carrier <br>
-                <img src="icons/location.png" width="20px"> Kocaeli, Türkiye <br>
-                <img src="icons/calender.png" width="20px"> Feb. 2021 to Present
+    </header>
+
+    <main>
+
+        <!-- ============ ABOUT ============ -->
+        <section id="about" class="band band-about">
+            <div class="wrap about">
+                <img class="portrait" src="images/profile_photo.png" alt="Portrait of Amneh Jaber" width="460"
+                    height="460">
+                <div class="about-text">
+                    <h2>About</h2>
+                    <p class="big">I'm a mechanical engineer from Jordan, living and working in Türkiye. My field is
+                        thermal-fluid systems: how heat and fluids move through the machines that heat, cool and
+                        pump.</p>
+                    <p>At Alarko-Carrier's R&amp;D department I've worked across the HVAC range, from air handling
+                        units, rooftop units and fan coils to air-to-water heat pumps and circulation pumps. I hold an
+                        M.Sc. in thermal-fluid systems from Colorado School of Mines and a B.Sc. in thermal power from
+                        Jordan University of Science and Technology.</p>
+                    <p>The problems I enjoy most are in HVAC/R, battery thermal management and energy systems. Away
+                        from work I cook, practise my Turkish, and go for long walks with music on.</p>
+                    <img class="signature" src="images/signiture.png" alt="Amneh Jaber's signature in Arabic"
+                        width="150" height="90">
+                </div>
             </div>
-            <br><br>
-            <div id="job-description">
-                <ul>
-                    <li>Designed circulation pump impellers and volutes using ANSYS CFX, BladeGen, and Vista CPD, performing CFD simulations to analyze fluid flow, pressure distribution, and optimize overall efficiency.</li>
-                    <li>Contributed to the development of various HVAC products, including industrial air handling units (AHU), industrial Rooftop units, Fan Coil units, residential air-to-water heat pumps, and circulation pumps for residential combi boilers.</li>
-                    <li>Performed aeraulic and thermal testing on fan coil units by organizing work among lab personal to ensure that tests are completed correctly, in a timely manner, and in accordance with regulatory standards.</li>
-                    <li>Analyzed rooftop unit (industrial air conditioner) test data to validate performance and conducted 1-D simulations using Carrier IPM under various operating conditions for Eurovent certification and R&D.</li>
-                    <li>Developed a model-based component matching system for AHU Direct Expansion (DX) coils.</li>
-                    <li>Performed analysis and conducted simulations of water coils under various Eurovent test conditions for Fan Coil Units using Python.</li>
+        </section>
 
-                </ul>
+        <!-- ============ WORK ============ -->
+        <section id="work" class="band band-work">
+            <div class="wrap">
+                <h2 class="section-title">Work</h2>
+
+                <ol class="timeline">
+                    <li class="job job-current">
+                        <p class="when">Feb 2021 – present</p>
+                        <div class="job-body">
+                            <div class="job-head">
+                                <div>
+                                    <h3>Research and development engineer</h3>
+                                    <p class="where">Alarko-Carrier, Kocaeli, Türkiye</p>
+                                </div>
+                                <img class="logo" style="--h: 64px" src="images/logos/alarko-carrier-logo.png" alt="Alarko-Carrier logo"
+                                    loading="lazy">
+                            </div>
+                                                            <ul>
+                                    <li>Design circulation-pump impellers and volutes with ANSYS CFX, BladeGen and
+                                        Vista CPD, using CFD to study flow and pressure distribution and raise
+                                        efficiency.</li>
+                                    <li>Contributed to industrial air handling units, rooftop units, fan coil units,
+                                        residential air-to-water heat pumps and circulation pumps for combi boilers.
+                                    </li>
+                                    <li>Organised aeraulic and thermal testing of fan coil units in the lab, keeping
+                                        tests correct, on time and within the standards.</li>
+                                    <li>Analysed rooftop unit test data and ran 1-D simulations in Carrier IPM for
+                                        Eurovent certification and R&amp;D.</li>
+                                    <li>Built a model-based component matching system for AHU direct-expansion coils,
+                                        and Python simulations of fan-coil water coils under Eurovent conditions.</li>
+                                </ul>
+                        </div>
+                    </li>
+
+                    <li class="job">
+                        <p class="when">Feb 2020 – Sep 2020</p>
+                        <div class="job-body">
+                            <div class="job-head">
+                                <div>
+                                    <h3>Freelance mechanical engineer</h3>
+                                    <p class="where">Upwork, remote (USA) during the Covid shutdown</p>
+                                </div>
+                                <img class="logo" style="--h: 34px" src="images/logos/upwork-logo.png" alt="Upwork logo" loading="lazy">
+                            </div>
+                            <ul>
+                                <li>Python development, embedded programming in C/C++, and mechanical design.</li>
+                                <li>Designed and coded a linear actuator, driver and control panel for a hidden door.
+                                </li>
+                                <li>Wrote the firmware for an AC relay driver panel with a user-programmable seven-day
+                                    rolling window.</li>
+                                <li>Designed and selected components for a telescoping optical thermometer for
+                                    Covid-19 screening.</li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="job">
+                        <p class="when">Feb 2019 – Dec 2019</p>
+                        <div class="job-body">
+                            <div class="job-head">
+                                <div>
+                                    <h3>Graduate student researcher</h3>
+                                    <p class="where">Colorado School of Mines, Colorado, USA</p>
+                                </div>
+                                <img class="logo" style="--h: 64px" src="images/logos/csm-logo.png" alt="Colorado School of Mines logo"
+                                    loading="lazy">
+                            </div>
+                            <ul>
+                                <li>Built OpenStudio HVAC models of several campus buildings from mechanical drawings,
+                                    tuned them with building-automation data and validated them against electricity,
+                                    heating and cooling bills.</li>
+                                <li>Analysed chiller and building load data on a central plant loop to work out each
+                                    building's and chiller's share of the total.</li>
+                                <li>Studied vehicle-to-grid as a fix for the grid's duck curve: simulated homes in
+                                    BEopt and scaled them to grid level, modelled battery degradation, compared
+                                    optimised and unoptimised charging, and costed adoption against a time-of-use
+                                    tariff.</li>
+                            </ul>
+                            <p class="docs">
+                                <a href="pdf-files/campus-energy-project.pdf" target="_blank" rel="noopener">Campus
+                                    energy project, summary (PDF)</a>
+                                <a href="pdf-files/hvac-report.pdf" target="_blank" rel="noopener">Vehicle-to-grid
+                                    and the duck curve, report (PDF)</a>
+                                <a href="pdf-files/hvac-presentation.pdf" target="_blank"
+                                    rel="noopener">Vehicle-to-grid and the duck curve, slides (PDF)</a>
+                            </p>
+                        </div>
+                    </li>
+
+                    <li class="job">
+                        <p class="when">Jan 2018 – Aug 2018</p>
+                        <div class="job-body">
+                            <div class="job-head">
+                                <div>
+                                    <h3>Mechanical project engineer</h3>
+                                    <p class="where">Dağgaz Gas Odorizing and Chemical Dosing Systems, Kocaeli,
+                                        Türkiye</p>
+                                </div>
+                                <img class="logo" style="--h: 38px" src="images/logos/daggaz-logo.png" alt="Dağgaz logo" loading="lazy">
+                            </div>
+                            <ul>
+                                <li>Drew P&amp;IDs for odorizing and chemical injection systems and kept their
+                                    material lists.</li>
+                                <li>Reviewed tender documents and wrote technical quotations for several projects.
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="job">
+                        <p class="when">Jun 2016 – Sep 2016</p>
+                        <div class="job-body">
+                            <div class="job-head">
+                                <div>
+                                    <h3>Mechanical engineering intern</h3>
+                                    <p class="where">Airport International Group, Queen Alia International Airport,
+                                        Amman, Jordan</p>
+                                </div>
+                                <img class="logo" style="--h: 100px" src="images/logos/qaia-aig-logo.png" alt="Airport International Group logo"
+                                    loading="lazy">
+                            </div>
+                            <ul>
+                                <li>Hands-on HVAC training at the airport's central utility plant.</li>
+                                <li>Design-for-manufacturing experience in the workshop and welding unit.</li>
+                                <li>Worked with the wastewater treatment plant engineers on filtering and
+                                    disinfection.</li>
+                            </ul>
+                        </div>
+                    </li>
+                </ol>
             </div>
-        </div>
+        </section>
 
-        <br>
-        <hr style="width: 50%;">
-        <br>
+        <!-- ============ PROJECTS ============ -->
+        <section id="projects" class="band band-projects">
+            <div class="wrap">
+                <h2 class="section-title">Projects</h2>
 
-        <div class="column1">
-            <img src="images/csm-logo.png" alt="Colorado School of Mines logo" width="55%">
-        </div>
-        <div class="column2">
+                <article class="project">
+                    <div class="project-media">
+                        <img src="images/pomsad-pump-geometry.jpg"
+                            alt="3D model of the case-study pump: inlet pipe, impeller, volute and diffuser, with the impeller shown separately"
+                            loading="lazy" width="666" height="544">
+                    </div>
+                    <div class="project-text">
+                        <p class="topic topic-paper">Published paper</p>
+                        <h3>Automated selection of the impeller outlet blade angle (β₂) in centrifugal pump hydraulic
+                            design</h3>
+                        <p class="venue">12th Pump and Valve Congress (12. Pompa-Vana Kongresi), Ankara, December 2026
+                        </p>
+                        <p>A method that sweeps β₂ from 15° to 35° for a given flow rate, head and speed, estimates the
+                            velocity triangles, slip and hydraulic losses for each angle, and keeps the angle with the
+                            highest predicted efficiency that still delivers the required head. It also returns the main
+                            impeller and volute dimensions. I implemented it as an Excel VBA macro and verified one
+                            design in ANSYS CFX.</p>
+                        <p class="docs">
+                            <a href="pdf-files/Jaber-2026-POMSAD-paper.pdf" target="_blank" rel="noopener">Read the
+                                paper (PDF)</a>
+                        </p>
+                    </div>
+                </article>
 
-            <div id="job-summary">
-                <img src="icons/title.png" width="20px"> Graduate Student Researcher<br>
-                <img src="icons/company.png" width="20px"> Colorado School of Mines <br>
-                <img src="icons/location.png" width="20px"> Colorado, USA <br>
-                <img src="icons/calender.png" width="20px"> Feb. to Dec.2019
-            </div>
-            <br><br>
-
-            <div id="job-description">
-                <ul>
-                    <li>Created multiple Colorado School of Mines HVAC building models on OpenStudio.
+                <article class="project">
+                    <div class="project-media">
+                        <img src="images/Alarko.PNG"
+                            alt="Workflow of the component matching and thermal simulation tool" loading="lazy">
+                    </div>
+                    <div class="project-text">
+                        <p class="topic topic-heat">Heat exchangers</p>
+                        <h3>Model-based component matching and thermal simulation</h3>
+                        <p class="award">First place, Alarko Holding New Ideas Competition 2023. Mention award in 2024
+                            for the DX coil distributor selection software.</p>
                         <ul>
-                            <li>Modeled multiple school of mines buildings in OpenStudio using mechanical drawings.</li>
-                            <li>Adjusting model parameters for main and secondary equipment using building automation
-                                system data.</li>
-                            <li>Validated the model against billing data for electricity, cooling, and heating loads.
-                            </li>
+                            <li>A matching system for direct-expansion coils that finds capacity, superheat,
+                                two-phase fraction and mass flow, iterating to a target superheat with the ACHP
+                                library.</li>
+                            <li>Python simulations of fan-coil water coils under Eurovent conditions: water-side
+                                pressure drop, flow rates, condensate, and total, sensible and latent heat.</li>
+                            <li>A VBA selection tool that lets the production team pick the right distributor and
+                                nozzle for AHU coils.</li>
                         </ul>
-                    </li>
-                    <li>Analyzed chiller and building energy load data on a central plant loop for multiple Colorado
-                        School of Mines buildings.
+                    </div>
+                </article>
+
+                <article class="project">
+                    <div class="project-media">
+                        <img src="images/heat1.png"
+                            alt="Fin temperature profiles of the battery cooling fin at 80, 65 and 50 mph"
+                            loading="lazy">
+                    </div>
+                    <div class="project-text">
+                        <p class="topic topic-heat">Heat transfer</p>
+                        <h3>Passive cooling for an EV battery pack</h3>
+                        <p>A lithium-ion prismatic cell modelled with an integrated cooling fin, extended to a full pack
+                            through symmetry, and tested in CFD at different vehicle speeds.</p>
+                        <p class="docs">
+                            <a href="pdf-files/heat-report.pdf" target="_blank" rel="noopener">Report (PDF)</a>
+                            <a href="pdf-files/heat-presentation.pdf" target="_blank" rel="noopener">Slides (PDF)</a>
+                        </p>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <div class="project-media">
+                        <img src="images/cfd1.PNG" alt="CFD model of a Francis turbine blade passage" loading="lazy">
+                    </div>
+                    <div class="project-text">
+                        <p class="topic topic-flow">Fluid mechanics</p>
+                        <h3>CFD on a Francis turbine blade</h3>
+                        <p>Meshed and solved in ANSYS CFX, validated against earlier work, then run at several mass flow
+                            rates to see how pressure changes through the runner.</p>
+                        <p class="docs">
+                            <a href="pdf-files/cfd-report.pdf" target="_blank" rel="noopener">Report (PDF)</a>
+                            <a href="images/cfd.gif" target="_blank" rel="noopener">Flow animation (GIF, 24 MB)</a>
+                        </p>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <div class="project-media">
+                        <img src="images/cfd2.png" alt="Velocity contours and streamlines of air moving through a house"
+                            loading="lazy">
+                    </div>
+                    <div class="project-text">
+                        <p class="topic topic-flow">Fluid mechanics</p>
+                        <h3>Transient air distribution through a house</h3>
+                        <p>Built the conditioned space in ANSYS DesignModeler, then simulated it in Fluent to get
+                            velocity contours and streamlines over time.</p>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <div class="project-media">
+                        <img src="images/hvac1.PNG" alt="BEopt optimisation results for an apartment retrofit"
+                            loading="lazy">
+                    </div>
+                    <div class="project-text">
+                        <p class="topic topic-energy">Energy systems</p>
+                        <h3>Energy retrofit of my own apartment</h3>
+                        <p>Modelled my two-storey apartment in BEopt, calibrated it to the utility bills, and found the
+                            retrofit package with the best savings for the shortest payback.</p>
+                        <p class="docs">
+                            <a href="pdf-files/hvac-mini-project-report.pdf" target="_blank" rel="noopener">Report
+                                (PDF)</a>
+                        </p>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <div class="project-media">
+                        <video controls muted playsinline preload="none" poster="images/robot.png">
+                            <source src="images/robot.mp4" type="video/mp4">
+                            Your browser can't play this video.
+                        </video>
+                    </div>
+                    <div class="project-text">
+                        <p class="topic topic-controls">Controls</p>
+                        <h3>Self-balancing robot that avoids obstacles</h3>
                         <ul>
-                            <li>Calculated the electric and cooling loads for the buildings and chillers in a central
-                                plant using sensor data from the building automation system.</li>
-                            <li>Determined the contribution of several buildings and chillers on the total energy load.
-                            </li>
+                            <li>Designed the assembly in Fusion 360, placing parts to raise the moment of inertia while
+                                keeping weight down.</li>
+                            <li>Built the circuit: ultrasonic distance sensor, IMU and two motor drivers.</li>
+                            <li>Programmed an Arduino to balance with a PID loop and steer around obstacles.</li>
                         </ul>
-                    </li>
-                    <li>Performed a study to evaluate the use of vehicle to grid technology as a solution to grid
-                        instability problems.
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ============ EDUCATION ============ -->
+        <section id="education" class="band band-education">
+            <div class="wrap">
+                <h2 class="section-title">Education</h2>
+                <div class="degrees">
+                    <article class="degree">
+                        <img src="images/logos/csm-logo.png" alt="Colorado School of Mines logo" loading="lazy">
+                        <h3>M.Sc. Mechanical Engineering</h3>
+                        <p class="major">Thermal-fluid systems</p>
+                        <p class="where">Colorado School of Mines, USA, Dec 2019</p>
+                    </article>
+                    <article class="degree">
+                        <img src="images/logos/just-logo.png" alt="Jordan University of Science and Technology logo"
+                            loading="lazy">
+                        <h3>B.Sc. Mechanical Engineering</h3>
+                        <p class="major">Thermal power</p>
+                        <p class="where">Jordan University of Science and Technology, Jan 2017</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ SKILLS ============ -->
+        <section id="skills" class="band band-skills">
+            <div class="wrap">
+                <h2 class="section-title">Skills</h2>
+                <div class="skill-cols">
+                    <div class="skill-group">
+                        <h3>Simulation and design software</h3>
+                        <dl>
+                            <dt>CFD and turbomachinery</dt>
+                            <dd>ANSYS CFX, ANSYS Fluent, BladeGen, Vista CPD</dd>
+                            <dt>HVAC and building energy</dt>
+                            <dd>Carrier IPM, Carrier CoilPC, OpenStudio, BEopt</dd>
+                            <dt>CAD</dt>
+                            <dd>PTC Creo, SolidWorks, AutoCAD, Fusion 360</dd>
+                            <dt>Programming</dt>
+                            <dd>Python, VBA, Arduino (C/C++), MATLAB, EES, PTC Mathcad, HTML/CSS</dd>
+                        </dl>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Engineering</h3>
                         <ul>
-                            <li>Simulated a set of residential units using BEOpt and scaled the set to simulate the
-                                entire grid.</li>
-                            <li>Recreated a problematic daily demand curve on a grid level (Duck Curve).</li>
-                            <li>Simulated the effect of vehicle to grid use on battery degradation over time.</li>
-                            <li>Studied the effect of optimized vs. unoptimized charging of the vehicle on the grid.
-                            </li>
-                            <li>Calculated the vehicle to grid adoption costs and a time of use electric utility
-                                schedule to balance it out.</li>
+                            <li>Thermodynamics, fluid mechanics and heat transfer, from analysis to system design</li>
+                            <li>HVAC system design and building energy modelling</li>
+                            <li>EV battery thermal management, design and simulation</li>
+                            <li>Aeraulic and thermal lab testing; strain gauges, accelerometers, oscilloscopes</li>
+                            <li>Numerical methods for algebraic, differential and nonlinear problems</li>
+                            <li>Dynamic system modelling and basic control design</li>
+                            <li>Engineering economics and cost analysis</li>
                         </ul>
-                    </li>
-                </ul>
-
-                <a href="pdf-files/campus-energy-project.pdf" target="_blank" class="button">Campus Energy Project -
-                    Summary</a>
-                <div><br></div>
-                <a href="pdf-files/hvac-report.pdf" target="_blank" class="button">Electric Vehicle Energy
-                    Storage as a Solution to the Duck Curve Problem - Report</a>
-                <div><br></div>
-                <a href="pdf-files/hvac-presentation.pdf" target="_blank" class="button">Electric Vehicle Energy Storage
-                    as a Solution to the Duck Curve Problem - Presentation</a>
-                <br><br>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Languages</h3>
+                        <dl class="langs">
+                            <dt>Arabic</dt>
+                            <dd>Native</dd>
+                            <dt>English</dt>
+                            <dd>Full professional</dd>
+                            <dt>Turkish</dt>
+                            <dd>Functional</dd>
+                        </dl>
+                    </div>
+                </div>
             </div>
+        </section>
+    </main>
 
+    <!-- ============ CONTACT ============ -->
+    <footer id="contact" class="contact">
+        <div class="wrap">
+            <h2>Get in touch</h2>
+            <a class="contact-email" href="mailto:amneh.aj94@gmail.com">amneh.aj94@gmail.com</a>
+            <ul class="contact-list">
+                <li><a href="tel:+905524530341">+90 552 453 03 41</a></li>
+                <li><a href="https://www.linkedin.com/in/amneh-jaber/" target="_blank" rel="noopener">LinkedIn</a>
+                </li>
+                <li><a href="pdf-files/Amneh Jaber (Resume) - 2026.pdf" target="_blank" rel="noopener">Résumé
+                        (PDF)</a></li>
+                <li>Kocaeli, Türkiye</li>
+            </ul>
         </div>
+    </footer>
 
-        <br>
-        <hr style="width: 50%;">
-        <br>
-
-        <div class="column1">
-            <img src="images/daggaz-logo.png" alt="Daggaz logo" width="70%">
-        </div>
-        <div class="column2">
-
-            <div id="job-summary">
-                <img src="icons/title.png" width="20px"> Mechanical Project Engineer<br>
-                <img src="icons/company.png" width="20px"> Dağgaz Gas Odorizing and Chemical Dosing Systems<br>
-                <img src="icons/location.png" width="20px"> Kocaeli, Türkiye <br>
-                <img src="icons/calender.png" width="20px"> Jan. to Aug. 2018
-            </div>
-            <br><br>
-
-            <div id="job-description">
-                <ul>
-                    <li>Designed Piping and Instrumentation Diagrams (P&ID) for odorizing and chemical injection
-                        systems.
-                    </li>
-                    <li>Created and managed material lists for designed systems.</li>
-                    <li>Examined and analysed tender documents.</li>
-                    <li>Wrote up technical quotations with summary of the deliverables for multiple projects.</li>
-                    <br>
-                </ul>
-
-            </div>
-        </div>
-
-        <br>
-        <hr style="width: 50%;">
-        <br>
-
-        <div class="column1">
-            <img src="images/qaia-aig-logo.png" alt="QAIA-AIG logo" width="70%">
-        </div>
-        <div class="column2">
-
-            <div id="job-summary">
-                <img src="icons/title.png" width="20px"> Mechanical Engineer - Intern<br>
-                <img src="icons/company.png" width="20px"> Airport International Group (AIG) | QAIA <br>
-                <img src="icons/location.png" width="20px"> Amman, Jordan <br>
-                <img src="icons/calender.png" width="20px"> Jun. to Sept. 2016
-            </div>
-            <br><br>
-
-            <div id="job-description">
-                <ul>
-                    <li>Received hands on HVAC engineering training at the central utility plant HVAC unit.</li>
-                    <li>Gained some design for manufacturing experience at the workshop and welding unit.</li>
-                    <li>Worked alongside engineers in the wastewater treatment plant, studied requirements, and became
-                        familiar with the filtering and disinfection process.</li>
-                    <br><br>
-                </ul>
-
-            </div>
-        </div>
-
-        <br>
-        <hr style="width: 50%;">
-        <br>
-
-        <div class="column1">
-            <img src="images/upwork-logo.png" alt="Upwork logo" width="70%">
-        </div>
-        <div class="column2">
-
-            <div id="job-summary">
-                <img src="icons/title.png" width="20px"> Mechanical Engineer - Freelance (Upwork)<br>
-                <img src="icons/company.png" width="20px"> Remote work during Covid shutdown<br>
-                <img src="icons/location.png" width="20px"> USA <br>
-                <img src="icons/calender.png" width="20px"> Feb. 2020 to Sep. 2020
-            </div>
-            <br><br>
-
-            <div id="job-description">
-                <ul>
-                    <li>Python development, embedded system programming (C/C++), and mechanical system design.</li>
-                    <li>Relevant Freelance Projects:</li>
-                    <ul>
-                        <li>Designed and developed the code of a hidden door linear actuator, driver, and control panel.
-                        </li>
-                        <li>Wrote the embedded code for an AC relay driver panel with user programmable 7 day rolling
-                            window.
-                        </li>
-                        <li>Designed and selected the components of a telescoping optical thermometer for Covid-19
-                            screening.
-                        </li>
-                    </ul>
-                </ul>
-            </div>
-        </div>
-
-        <br>
-        <hr style="width: 50%;">
-        <br>
-    </div>
-
-    <div id="education">
-
-        <h1>[ Education ]</h1>
-        <br>
-        <div id="side" style="float:left; width: 50%;">
-            <p>Colorado School of Mines<br>
-                M.Sc. Mechanical Engineering<br>
-                [ Thermal Fluid Systems ]<br>
-                Dec. 2019</p>
-            <img src="images/csm-logo.png" alt="Colorado School of Mines Logo" width="30%">
-        </div>
-
-        <div id="side" style="float:right;  width: 50%;">
-            <p>Jordan University of Science and Technology<br>
-                B.Sc. Mechanical Engineering<br>
-                [ Thermal Power ]<br>
-                Jan. 2017</p>
-            <img src="images/just-logo.png" alt="Jordan University of Science and Technology Logo" width="35%">
-        </div>
-    </div>
-
-    <!--SLIDING PROJECTS SECTION-->
-
-    <div id="slider">
-
-        <a href="#slide-1">1</a>
-        <a href="#slide-2">2</a>
-        <a href="#slide-3">3</a>
-        <a href="#slide-4">4</a>
-        <a href="#slide-5">5</a>
-        <a href="#slide-6">6</a>
-
-
-        <div class="slides">
-            <div id="slide-1">
-                <h1>[ Projects ]</h1>
-
-                <p>Designed and analysed a passive electric vehicle battery cooling solution.</p>
-                <br>
-                <ul>
-                    <li>A single prismatic cell of a lithium ion battery was modeled along with an integrated cooling
-                        fin.
-                    </li>
-                    <li>The single cell model was expanded to a full battery pack simulation using symmetry conditions.
-                    </li>
-                    <li>The effectiveness of the cooling solution was assessed at different vehicle speeds using CFD.
-                    </li>
-                </ul>
-
-                <img src="images/heat1.png" alt="Passive Electric Vehicle Battery Thermal Management Solution"
-                    width="60%">
-                <img src="images/heat2.png" alt="Passive Electric Vehicle Battery Thermal Management Solution"
-                    width="60%">
-                <br>
-
-                <a href="pdf-files/heat-report.pdf" target="_blank" class="button"> Passive Electric Vehicle Battery
-                    Thermal Management Solution - Report</a>
-                <br>
-                <a href="pdf-files/heat-presentation.pdf" target="_blank" class="button"> Passive Electric Vehicle
-                    Battery Thermal Management Solution - Presentation</a>
-
-            </div>
-            <div id="slide-2">
-                <h1>[ Projects ]</h1>
-
-                <p>Performed a computational fluid dynamic analysis on a Francis turbine blade design using ANSYS CFX.
-                </p>
-                <br>
-                <ul>
-                    <li>Optimized meshing parameters and generated the mesh for the geometry.</li>
-                    <li>Setup the solver parameters then configured boundary and initial conditions.</li>
-                    <li>Validated the Francis turbine model against prior work.</li>
-                    <li>Showed different case studies for different mass flow rates and studied pressures variations.
-                    </li>
-                </ul>
-
-
-                <img src="images/cfd1.PNG" alt="Fluid Dynamic Analysis on a Francis Turbine Blade Design" width="50%">
-                <br>
-                <img id="" src="images/cfd.gif" alt="Fluid Dynamic Analysis on a Francis Turbine Blade Design"
-                    width="50%">
-
-                <br>
-                <a href="pdf-files/cfd-report.pdf" target="_blank" class="button">Fluid Dynamic Analysis on a Francis
-                    Turbine Blade Design - Report</a>
-            </div>
-
-            <div id="slide-3">
-                <h1>[ Projects ]</h1>
-
-                <p>Performed a transient CFD analysis on air distribution through a house using ANSYS Fluent.</p>
-                <br>
-                <ul>
-                    <li>Created a geometry of the conditioned space in ANSYS design modeler.</li>
-                    <li>Optimized meshing parameters and setup the solver parameters with the boundary conditions.</li>
-                    <li>Simulated the model and created velocity contours and streamline plots.</li>
-                </ul>
-
-                <img src="images/cfd2.png" alt="Transient CFD Analysis on Air Distribution Through a House" width="70%">
-            </div>
-
-            <div id="slide-4">
-                <h1>[ Projects ]</h1>
-
-                <p>Used BEOpt to perform an energy footprint optimization study on a fitted house
-                    model.</p>
-                <br>
-                <ul>
-                    <li>Modeled my apartment using BEOpt (a 2-story apartment unit).</li>
-                    <li>Calibrated the model to match measured utility data.</li>
-                    <li>Found the most cost-effective retrofit package that will reduce energy usage while having a low
-                        payback
-                        period.</li>
-                </ul>
-                <img src="images/hvac1.PNG" alt="Energy Footprint Optimization Study on a Fitted House Model"
-                    width="70%">
-                <br>
-                <a href="pdf-files/hvac-mini-project-report.pdf" target="_blank" class="button">Energy Footprint
-                    Optimization Study on a Fitted House Model - Report</a>
-            </div>
-
-            <div id="slide-5">
-                <h1>[ Projects ]</h1>
-
-                <p>Won "First Place Award" at Alarko holding for participating in the "2023 New Ideas Competition" with the project titled "Model-Based Component Matching & Thermal Simulation" and won the "Mention Award" for "2024 New Ideas Competition" for the "DX Coil Distributor Selection Software"</p>
-                <br>
-                <ul>
-                    <li>Developed a model-based component matching system for Direct Expansion coils to
-                        calculate capacity, superheat temperature, two-phase fraction and mass flow while focusing
-                        on achieving a target superheat temperature using ACHP library and iterative methods.
-                    </li>
-                    <li>Conducted simulations of water coils under various Eurovent test conditions
-                        for Alarko Fan Coil Units (FCU) to find water side pressure drop, water flow rate, condensate
-                        flow rate, total, sensible and latent heats. Calculations were done
-                        using Python while considering various factors such as water and air properties, coil
-                        geometry, and operating conditions.</li>
-                    <li>
-                        Developed an Excel macro using Visual Basic for Applications (VBA) to create user friendly 
-                        selection software. This tool enabled the production team to choose the appropriate distributor
-                         and nozzle for coils used in air handling units (AHUs). 
-                    </li>
-                </ul>
-                <img src="images/Alarko.PNG" alt="Model-Based Component Matching & Thermal Simulation" width="640"
-                style="float: left;">
-
-            </div>
-
-            <div id="slide-6">
-                <h1>[ Projects ]</h1>
-
-                <p>Created a balancing robot with obstacle avoidance.</p>
-                <br>
-
-                <ul>
-                    <li>Designed the mechanical assembly of the robot using Fusion 360 and adjusted component placement
-                        to
-                        increase the moment of inertia while minimizing weight.</li>
-                    <li>Assembled the robot and built the circuit to measure distance from an ultrasonic sensor, read
-                        inertial
-                        data from an IMU, and drive two motors.</li>
-                    <li>Programmed an Arduino microcontroller to balance the robot using a PID feedback loop and avoid
-                        obstacles.</li>
-                </ul>
-
-                <img src="images/robot.png" alt="Balancing Robot with Obstacle Avoidance" width="640"
-                    style="float: left;">
-                <br>
-                <video width="230" controls muted>
-                    <source src="images/robot.mp4" alt="Balancing Robot Video" type="video/mp4" style="float: right;">
-                    Your browser does not support HTML video.
-                </video>
-
-                </ul>
-            </div>
-
-        </div>
-    </div>
-
-
-    <!--END-->
-
-    <div id="skills">
-
-        <h1>[ Skills ]</h1>
-        <div class="all-sections">
-
-            <div class="section">
-                <img src="icons/computer-skills.png">
-                <ul>
-                    <li><strong>Computer Skills:</strong></li>
-                    <br>
-                    <ul>
-                        <li>HVAC thermal modeling and simulation: <strong>OpenStudio, BEOpt, Carrier IPM & Carrier CoilPC.</strong></li>
-                        <li>CAD, FEA and CFD packages: <strong>PTC Creo, AutoCAD, SolidWorks, ANSYS CFX, ANSYS Fluent.</strong></li>
-                        <li>Programming languages: <strong>Python, Visual Basic, Arduino (C/C++), MATLAB, EES, PTC Mathcad, HTML/CSS.</strong></li>
-                        <br><br>
-
-                    </ul>
-                </ul>
-            </div>
-
-            <div class="section">
-                <img src="icons/engineering-skills.png">
-                <ul>
-                    <li><strong>Engineering Skills:</strong></li>
-                    <br>
-                    <ul>
-                        <li>Thermodynamic, fluid mechanics, and heat transfer analysis and system design.</li>
-                        <li>HVAC system design and building energy modeling.</li>
-                        <li>Engineering economics and cost analysis.</li>
-                        <li>Instrumentation and testing: strain gauges, accelerometers, oscilloscopes.</li>
-                        <li>Electric vehicle battery thermal management, design, and simulation</li>
-                        <li>Mathematical modeling and basic control design of dynamic systems.</li>
-                        <li>Working knowledge of strain gauges, accelerometers, oscilloscopes, and other instrumentation equipment.</li>
-                        <li>Electric vehicle battery thermal management, design and simulation.</li>
-                        <li>Numerical analysis and solving complex engineering problems (algebraic, differential, and nonlinear).</li>
-                        <br><br>
-                    </ul>
-                </ul>
-            </div>
-
-            <div class="section">
-                <img src="icons/languages.png">
-                <ul>
-                    <li><strong>Languages:</strong></li>
-                    <br>
-                    <ul>
-                        <li>Native <strong>Arabic</strong>.</li>
-                        <li>Full professional <strong>English</strong>.</li>
-                        <li>Functional command of <strong>Turkish</strong>.</li>
-                        <br><br>
-                    </ul>
-                </ul>
-            </div>
-
-        </div>
-        <br><br>
-    </div>
-
-    <div class="mobile-footer">
-        <a href="mailto:amneh.aj94@gmail.com"><img src="icons/email.png" width="40px"></a>
-        <a href="https://www.linkedin.com/in/amneh-jaber/" target="_blank"><img src="icons/linkedin.png"
-                width="40px"></a>
-        <a href="pdf-files/Amneh Jaber (Resume) - 2026.pdf" target="_blank"><img src="icons/resume.png"
-                width="40px"></a>
-    </div>
-
+    <script src="flow.js"></script>
+    <script>
+        // stop the pump drawing for people who prefer less motion
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            document.documentElement.classList.add('still');
+        }
+    </script>
 </body>
 
-<footer>
-    <div class="contact-me">
-
-        <a><img src="icons/phone.png" width="20px"> +90 (552) 453 03 41</a>
-        <a href="mailto:amneh.aj94@gmail.com"><img src="icons/email.png" width="20px"> amneh.aj94@gmail.com</a>
-        <a href="pdf-files/Amneh Jaber (Resume) - 2026.pdf" target="_blank"><img src="icons/resume.png" width="20px">
-            Resume</a>
-        <a href="https://www.linkedin.com/in/amneh-jaber/" target="_blank"><img src="icons/linkedin.png" width="20px">
-            linkedin</a>      
-    </div>
-        
-</footer>
-<!-- <div class="badge-base LI-profile-badge" data-locale="en_US" data-size="medium" data-theme="light" data-type="VERTICAL" data-vanity="amneh-jaber" data-version="v1"><a class="badge-base__link LI-simple-link" href="https://tr.linkedin.com/in/amneh-jaber?trk=profile-badge">Amneh Jaber</a></div> -->
-              
 </html>
