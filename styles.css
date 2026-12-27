@@ -367,14 +367,6 @@ h3 {
     max-width: var(--measure);
 }
 
-/* signature: small, signed off at the right end of the text */
-.signature {
-    width: 96px;
-    height: auto;
-    mix-blend-mode: multiply;
-    margin: 1rem 0 0 auto;
-}
-
 /* work: cold blue */
 .band-work {
     background: #edf3ff;
@@ -831,10 +823,6 @@ h3 {
     .portrait {
         max-width: 220px;
         margin: 0 auto;
-    }
-
-    .signature {
-        width: 84px;
     }
 
     .timeline::before {
